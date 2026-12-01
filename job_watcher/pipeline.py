@@ -7,7 +7,7 @@ import gzip
 import json
 import logging
 import time
-from datetime import datetime, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
@@ -129,10 +129,10 @@ def fetch_sources(raw_root: Path, day: str, session: requests.Session | None = N
         try:
             payload = _fetch_paginated(source, session)
             # Validate/normalize before saving: malformed source data becomes a clean source failure.
-            normalize_payload(source, payload)
+            normalized = normalize_payload(source, payload)
             _write_raw(day_dir / f"{source.slug}.json.gz", payload)
             result["ok"] = True
-            result["count"] = _payload_count(source, payload)
+            result["count"] = len(normalized)
         except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
             LOGGER.warning("%s failed: %s", source.employer, exc)
             result["error"] = str(exc)
@@ -142,6 +142,36 @@ def fetch_sources(raw_root: Path, day: str, session: requests.Session | None = N
         successful_days = sorted(path.parent.name for path in raw_root.glob(f"*/{source_slug}.json.gz"))
         result["last_successful_run"] = successful_days[-1] if successful_days else ""
     return results
+
+
+def missing_snapshot_days(raw_root: Path, through_day: str) -> list[str]:
+    """Return dates missing between the first successful snapshot and today."""
+
+    successful_days = sorted(path.parent.name for path in raw_root.glob("*/*.json.gz")) if raw_root.exists() else []
+    if not successful_days:
+        return []
+    first_day = date.fromisoformat(successful_days[0])
+    last_day = date.fromisoformat(through_day)
+    existing_days = set(successful_days)
+    missing: list[str] = []
+    day = first_day
+    while day < last_day:
+        day_text = day.isoformat()
+        if day_text not in existing_days:
+            missing.append(day_text)
+        day += timedelta(days=1)
+    return missing
+
+
+def backfill_missing_days(raw_root: Path, through_day: str, session: requests.Session | None = None) -> list[str]:
+    """Fetch a current source snapshot for each missed day before today's run."""
+
+    session = session or requests.Session()
+    missing_days = missing_snapshot_days(raw_root, through_day)
+    for missed_day in missing_days:
+        LOGGER.warning("backfilling missed snapshot day %s", missed_day)
+        fetch_sources(raw_root, missed_day, session=session)
+    return missing_days
 
 
 def _write_status(path: Path, status: dict[str, Any]) -> None:
@@ -155,6 +185,7 @@ def run_pipeline(base_dir: Path, run_time: datetime | None = None, session: requ
     day = now.date().isoformat()
     data_dir = base_dir / "data"
     raw_root = data_dir / "raw"
+    backfilled_days = backfill_missing_days(raw_root, day, session=session)
     fetch_results = fetch_sources(raw_root, day, session=session)
 
     rows = build_history_rows(raw_root)
@@ -170,6 +201,7 @@ def run_pipeline(base_dir: Path, run_time: datetime | None = None, session: requ
         "open": sum(row.get("status") == "open" for row in persisted_rows),
         "new_today": sum(row.get("first_seen") == day and row.get("first_run") != "true" for row in persisted_rows),
         "removed_today": sum(row.get("removed_date") == day for row in persisted_rows),
+        "backfilled_days": backfilled_days,
         "sources": fetch_results,
     }
     _write_status(data_dir / "status.json", status)

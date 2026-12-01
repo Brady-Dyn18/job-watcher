@@ -60,11 +60,11 @@ The entry-level role rule marks a posting `in_role=true` when its title contains
 - Treasury Analyst
 - Credit Analyst
 
-The rule also recognizes Finance Analyst and common reversed forms such as Credit Analyst, Finance. It excludes titles containing Senior, Sr, Lead, Principal, Staff, Manager, Director, Vice President, VP, Head, Intern, Internship, or analyst levels II–V. All postings remain in the history; the rule only labels them. Optional source text is parsed into early-career, experience-years, education, workplace, schedule, and salary metadata.
+The rule also recognizes Finance Analyst and common reversed forms such as Credit Analyst, Finance. It excludes titles containing Senior, Sr, Lead, Principal, Staff, Manager, Director, Vice President, VP, Head, Intern, Internship, or analyst levels II–V. Only postings with a U.S. location enter the history, details, Issues, and site; raw source snapshots remain available for reproducibility. Optional source text is parsed into early-career, experience-years, education, workplace, schedule, and salary metadata.
 
 ## Pipeline and data
 
-GitHub Actions runs `python -m job_watcher.pipeline` once a day. Each source is attempted independently. Successful responses are saved as `data/raw/YYYY-MM-DD/<source>.json.gz`; failed sources write no raw file and are recorded in `data/status.json`. A rerun replaces that day's raw snapshots.
+GitHub Actions runs `python -m job_watcher.pipeline` on a daily schedule with backup times to recover from a missed scheduled event. Before today's fetch, the pipeline fills any missing dates since the first successful snapshot with a catch-up source snapshot, then completes today's run. A guard prevents duplicate runs after the day's successful U.S. snapshot exists. Each source is attempted independently. Successful responses are saved as `data/raw/YYYY-MM-DD/<source>.json.gz`; failed sources write no raw file and are recorded in `data/status.json`. A rerun replaces that day's raw snapshots.
 
 The history is rebuilt from raw snapshots alone. The deterministic command is:
 

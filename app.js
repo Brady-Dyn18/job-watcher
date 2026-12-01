@@ -4,8 +4,11 @@ const state = { status: null, rows: [], details: {} };
 const ROLE_SHORTLIST_KEY = "finance-job-watcher-shortlist-v1";
 const BROWSE_PREFS_KEY = "finance-job-watcher-browse-preferences-v1";
 const SAVED_SEARCHES_KEY = "finance-job-watcher-saved-searches-v1";
-const APP_VERSION = "15";
+const APP_VERSION = "16";
 const US_STATE_CODES = new Set("AL AK AZ AR CA CO CT DE FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY DC".split(" "));
+const NON_US_LOCATION_MARKERS = /\b(australia|austria|belgium|brazil|canada|china|denmark|france|germany|india|ireland|italy|japan|mexico|netherlands|poland|singapore|south korea|spain|sweden|switzerland|taiwan|ukraine|united kingdom|vietnam|aus|bra|can|chn|deu|esp|fra|gbr|ind|irl|ita|jpn|mex|nld|pol|sgp)\b/i;
+const US_STATE_NAMES = ["Alabama", "Alaska", "Arizona", "Arkansas", "California", "Colorado", "Connecticut", "Delaware", "Florida", "Georgia", "Hawaii", "Idaho", "Illinois", "Indiana", "Iowa", "Kansas", "Kentucky", "Louisiana", "Maine", "Maryland", "Massachusetts", "Michigan", "Minnesota", "Mississippi", "Missouri", "Montana", "Nebraska", "Nevada", "New Hampshire", "New Jersey", "New Mexico", "New York", "North Carolina", "North Dakota", "Ohio", "Oklahoma", "Oregon", "Pennsylvania", "Rhode Island", "South Carolina", "South Dakota", "Tennessee", "Texas", "Utah", "Vermont", "Virginia", "Washington", "West Virginia", "Wisconsin", "Wyoming", "District of Columbia"];
+const US_CITY_NAMES = ["Atlanta", "Austin", "Bellevue", "Boston", "Chicago", "Culver City", "Dallas", "Denver", "Detroit", "Houston", "Los Angeles", "Menlo Park", "Miami", "Nashville", "New York", "New York City", "Palo Alto", "Philadelphia", "Phoenix", "Portland", "Redmond", "Salt Lake City", "San Diego", "San Francisco", "San Jose", "Seattle", "Sunnyvale", "Washington"];
 const FOCUS_EMPLOYERS = [
   { name: "JPMorgan Chase", group: "Financial services", url: "https://www.jpmorganchase.com/careers", roles: ["Financial Analyst", "Treasury Analyst", "Credit Analyst"] },
   { name: "Bank of America", group: "Financial services", url: "https://careers.bankofamerica.com/en-us/job-search", roles: ["Financial Analyst", "FP&A Analyst", "Credit Analyst"] },
@@ -182,9 +185,13 @@ function emptyMessage(message) { return `<div class="empty">${escapeHtml(message
 function isUnitedStatesLocation(location) {
   const value = String(location || "").trim();
   if (!value) return false;
-  if (/\b(united states|u\.s\.a?\.?|usa|remote\s*\(?us\)?|us\s*remote)\b/i.test(value)) return true;
+  if (/\b(united states(?: of america)?|u\.?\s*s\.?\s*a?\.?|usa)\b/i.test(value)) return true;
+  if (NON_US_LOCATION_MARKERS.test(value)) return false;
   const tokens = value.toUpperCase().replace(/[^A-Z\s]/g, " ").split(/\s+/).filter(Boolean);
-  return tokens.some((token) => US_STATE_CODES.has(token));
+  if (tokens.some((token) => US_STATE_CODES.has(token))) return true;
+  const lowered = value.toLowerCase();
+  return US_STATE_NAMES.some((name) => new RegExp(`\\b${name.toLowerCase()}\\b`).test(lowered))
+    || US_CITY_NAMES.some((city) => new RegExp(`\\b${city.toLowerCase()}\\b`).test(lowered));
 }
 
 function matchesMarketLocation(location, selected) {

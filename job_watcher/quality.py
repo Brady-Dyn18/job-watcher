@@ -7,7 +7,7 @@ import json
 from pathlib import Path
 
 from .history import load_history
-from .normalize import COMMON_COLUMNS
+from .normalize import COMMON_COLUMNS, is_united_states_location
 
 
 def validate_data(base_dir: Path) -> dict[str, int]:
@@ -19,6 +19,9 @@ def validate_data(base_dir: Path) -> dict[str, int]:
     missing_columns = [column for column in COMMON_COLUMNS if rows and column not in rows[0]]
     if missing_columns:
         raise ValueError(f"history.csv is missing columns: {', '.join(missing_columns)}")
+    outside_us = [row.get("posting_id", "") for row in rows if not is_united_states_location(row.get("location", ""))]
+    if outside_us:
+        raise ValueError(f"history.csv contains non-U.S. postings: {', '.join(outside_us[:5])}")
     details = json.loads((data_dir / "details.json").read_text(encoding="utf-8")) if (data_dir / "details.json").exists() else {}
     status = json.loads((data_dir / "status.json").read_text(encoding="utf-8")) if (data_dir / "status.json").exists() else {}
     if status and not isinstance(status.get("sources", []), list):

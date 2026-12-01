@@ -39,6 +39,58 @@ DETAIL_COLUMNS = (
     "finance_area",
 )
 
+US_STATE_CODES = frozenset(
+    "al ak az ar ca co ct de fl ga hi id il in ia ks ky la me md ma mi mn ms mo mt ne nv nh nj nm ny nc nd oh ok or pa ri sc sd tn tx ut vt va wa wv wi wy dc".split()
+)
+US_STATE_NAMES = (
+    "alabama", "alaska", "arizona", "arkansas", "california", "colorado", "connecticut", "delaware",
+    "florida", "georgia", "hawaii", "idaho", "illinois", "indiana", "iowa", "kansas", "kentucky",
+    "louisiana", "maine", "maryland", "massachusetts", "michigan", "minnesota", "mississippi",
+    "missouri", "montana", "nebraska", "nevada", "new hampshire", "new jersey", "new mexico",
+    "new york", "north carolina", "north dakota", "ohio", "oklahoma", "oregon", "pennsylvania",
+    "rhode island", "south carolina", "south dakota", "tennessee", "texas", "utah", "vermont",
+    "virginia", "washington", "west virginia", "wisconsin", "wyoming", "district of columbia",
+)
+US_CITY_NAMES = frozenset(
+    {
+        "atlanta",
+        "austin",
+        "bellevue",
+        "boston",
+        "chicago",
+        "culver city",
+        "dallas",
+        "denver",
+        "detroit",
+        "houston",
+        "los angeles",
+        "menlo park",
+        "miami",
+        "nashville",
+        "new york",
+        "new york city",
+        "palo alto",
+        "philadelphia",
+        "phoenix",
+        "portland",
+        "redmond",
+        "salt lake city",
+        "san diego",
+        "san francisco",
+        "san jose",
+        "seattle",
+        "sunnyvale",
+        "washington",
+    }
+)
+NON_US_MARKERS = (
+    "australia", "austria", "belgium", "brazil", "canada", "china", "denmark", "france", "germany",
+    "india", "ireland", "italy", "japan", "mexico", "netherlands", "poland", "singapore",
+    "south korea", "spain", "sweden", "switzerland", "taiwan", "ukraine", "united kingdom", "vietnam",
+    "aus", "bra", "can", "chn", "deu", "esp", "fra", "gbr", "ind", "irl", "ita", "jpn", "mex",
+    "nld", "pol", "sgp",
+)
+
 
 def _as_text(value: Any) -> str:
     if value is None:
@@ -48,6 +100,25 @@ def _as_text(value: Any) -> str:
     if isinstance(value, dict):
         return _as_text(value.get("name") or value.get("location") or value.get("title"))
     return " ".join(str(value).split())
+
+
+def is_united_states_location(value: Any) -> bool:
+    """Return whether a location is explicitly or unambiguously in the U.S."""
+
+    text = _as_text(value)
+    if not text:
+        return False
+    normalized = re.sub(r"[^a-z0-9]+", " ", text.casefold()).strip()
+    if re.search(r"\b(?:united states(?: of america)?|u s a|u s|usa)\b", normalized):
+        return True
+    if any(re.search(rf"\b{re.escape(marker)}\b", normalized) for marker in NON_US_MARKERS):
+        return False
+    tokens = set(normalized.split())
+    if tokens & US_STATE_CODES:
+        return True
+    if any(re.search(rf"\b{re.escape(name)}\b", normalized) for name in US_STATE_NAMES):
+        return True
+    return any(re.search(rf"\b{re.escape(city)}\b", normalized) for city in US_CITY_NAMES)
 
 
 def _date_from_value(value: Any) -> str:
@@ -346,5 +417,9 @@ def normalize_posting(source: SourceConfig, raw: dict[str, Any]) -> dict[str, An
 
 
 def normalize_payload(source: SourceConfig, payload: Any) -> list[dict[str, Any]]:
-    rows = [normalize_posting(source, raw) for raw in _jobs_from_payload(source, payload)]
+    rows = [
+        row
+        for row in (normalize_posting(source, raw) for raw in _jobs_from_payload(source, payload))
+        if is_united_states_location(row["location"])
+    ]
     return sorted({row["posting_id"]: row for row in rows}.values(), key=lambda row: row["posting_id"])

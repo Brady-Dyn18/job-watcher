@@ -1,5 +1,5 @@
 from job_watcher.config import SOURCES, SourceConfig
-from job_watcher.normalize import normalize_payload, title_in_role
+from job_watcher.normalize import is_united_states_location, normalize_payload, title_in_role
 
 
 def source(slug: str):
@@ -29,6 +29,39 @@ def test_greenhouse_conversion_to_common_columns():
     assert row["posted_date"] == "2026-01-02"
     assert row["in_role"] is True
     assert row["finance_area"] is True
+
+
+def test_normalization_keeps_only_united_states_locations():
+    rows = normalize_payload(
+        source("stripe"),
+        {
+            "jobs": [
+                {
+                    "id": 201,
+                    "title": "Financial Analyst",
+                    "location": {"name": "Chicago, IL"},
+                    "absolute_url": "https://example.test/stripe/201",
+                },
+                {
+                    "id": 202,
+                    "title": "Financial Analyst",
+                    "location": {"name": "London, United Kingdom"},
+                    "absolute_url": "https://example.test/stripe/202",
+                },
+            ]
+        },
+    )
+
+    assert [row["posting_id"] for row in rows] == ["stripe:201"]
+
+
+def test_united_states_location_classifier_is_strict_for_remote_jobs():
+    assert is_united_states_location("Remote - USA")
+    assert is_united_states_location("United States | Remote")
+    assert is_united_states_location("San Francisco")
+    assert not is_united_states_location("Remote")
+    assert not is_united_states_location("Remote - UK")
+    assert not is_united_states_location("Bengaluru, Karnataka, IND")
 
 
 def test_lever_conversion_to_common_columns():
