@@ -2485,6 +2485,17 @@
     "salary_min": 230000.0,
     "workplace_type": ""
   },
+  "affirm:8219408003": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 180000.0,
+    "salary_min": 130000.0,
+    "workplace_type": ""
+  },
   "affirm:8219412003": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "",
@@ -13320,6 +13331,17 @@
     "salary_min": 115600.0,
     "workplace_type": "On-site"
   },
+  "amazon:748df4ad-e098-48b8-9024-67ceb1b9197a": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 193200.0,
+    "salary_min": 142800.0,
+    "workplace_type": "On-site"
+  },
   "amazon:7492c3be-663a-4acc-8be0-5a19e80c6ac0": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -13648,6 +13670,17 @@
     "salary_currency": "",
     "salary_max": "",
     "salary_min": "",
+    "workplace_type": "On-site"
+  },
+  "amazon:77c514df-0772-450d-b20a-f7d9a1ea38c4": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 214500.0,
+    "salary_min": 158600.0,
     "workplace_type": "On-site"
   },
   "amazon:77ce9608-e875-48f0-bfb8-1806c92a9464": {
@@ -17544,6 +17577,17 @@
     "salary_min": 115600.0,
     "workplace_type": "On-site"
   },
+  "amazon:a51fdec4-f5ff-4a56-bc57-0d81cf7efe78": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "6+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 160000.0,
+    "salary_min": 118200.0,
+    "workplace_type": "On-site"
+  },
   "amazon:a525128c-1682-4cf6-ad90-a9064245896a": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -20787,6 +20831,17 @@
     "salary_currency": "USD",
     "salary_max": 212600.0,
     "salary_min": 157100.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:cab1d61f-afb5-46eb-925b-4b3b6b284455": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "6+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 184800.0,
+    "salary_min": 136600.0,
     "workplace_type": "On-site"
   },
   "amazon:cad10370-24ac-40d5-9539-e673c62ffc0e": {
@@ -53646,6 +53701,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "reddit:8329278": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4\u20137 years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "reddit:8329520": {
     "education_requirement": "",
     "employment_type": "",
@@ -64930,6 +64996,17 @@
     "salary_currency": "",
     "salary_max": "",
     "salary_min": "",
+    "workplace_type": ""
+  },
+  "twilio:7993959": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 218900.0,
+    "salary_min": 175120.0,
     "workplace_type": ""
   },
   "twilio:8026211": {

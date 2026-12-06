@@ -1,185 +1,185 @@
 {
-  "run_time": "2026-12-05T01:02:58.592169Z",
+  "run_time": "2026-12-06T00:12:44.652033Z",
   "first_run_date": "2026-11-25",
-  "days_with_success": 11,
-  "open": 5460,
-  "new_today": 97,
-  "removed_today": 95,
+  "days_with_success": 12,
+  "open": 5450,
+  "new_today": 7,
+  "removed_today": 19,
   "backfilled_days": [],
   "sources": [
     {
       "name": "Ramp",
       "ok": true,
       "count": 147,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Notion",
       "ok": true,
       "count": 92,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "OpenAI",
       "ok": true,
       "count": 650,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Linear",
       "ok": true,
       "count": 0,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Stripe",
       "ok": true,
       "count": 267,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Datadog",
       "ok": true,
       "count": 217,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Coinbase",
       "ok": true,
       "count": 187,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Affirm",
       "ok": true,
       "count": 106,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Toast",
       "ok": true,
       "count": 187,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Twilio",
       "ok": true,
-      "count": 39,
-      "last_successful_run": "2026-12-05"
+      "count": 40,
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Robinhood",
       "ok": true,
-      "count": 156,
-      "last_successful_run": "2026-12-05"
+      "count": 154,
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Airbnb",
       "ok": true,
       "count": 89,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Brex",
       "ok": true,
-      "count": 216,
-      "last_successful_run": "2026-12-05"
+      "count": 214,
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Chime",
       "ok": true,
       "count": 77,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Pinterest",
       "ok": true,
       "count": 122,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Reddit",
       "ok": true,
-      "count": 139,
-      "last_successful_run": "2026-12-05"
+      "count": 140,
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Samsara",
       "ok": true,
       "count": 206,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Asana",
       "ok": true,
       "count": 44,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Palantir",
       "ok": true,
       "count": 237,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "SoFi",
       "ok": true,
       "count": 58,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Block",
       "ok": true,
-      "count": 113,
-      "last_successful_run": "2026-12-05"
+      "count": 112,
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Plaid",
       "ok": true,
       "count": 129,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Upstart",
       "ok": true,
       "count": 74,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "LendingTree",
       "ok": true,
       "count": 20,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Current",
       "ok": true,
       "count": 0,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Adyen",
       "ok": true,
       "count": 108,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Webflow",
       "ok": true,
       "count": 22,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Marqeta",
       "ok": true,
       "count": 20,
-      "last_successful_run": "2026-12-05"
+      "last_successful_run": "2026-12-06"
     },
     {
       "name": "Amazon",
       "ok": true,
-      "count": 1738,
-      "last_successful_run": "2026-12-05"
+      "count": 1731,
+      "last_successful_run": "2026-12-06"
     }
   ]
 }
