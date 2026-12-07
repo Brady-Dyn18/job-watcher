@@ -6819,6 +6819,17 @@
     "salary_min": 104900.0,
     "workplace_type": "On-site"
   },
+  "amazon:231dd6fb-c4fe-4e30-babe-02f80cb23d07": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "6+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 200100.0,
+    "salary_min": 147900.0,
+    "workplace_type": "On-site"
+  },
   "amazon:23990bd5-8f40-45ef-98c9-eb18ed1d6292": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
