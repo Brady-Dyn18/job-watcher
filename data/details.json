@@ -36915,11 +36915,33 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "coinbase:8477646": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "coinbase:8477722": {
     "education_requirement": "",
     "employment_type": "",
     "experience_level": "",
     "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "coinbase:8480111": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -71816,6 +71838,39 @@
     "salary_currency": "USD",
     "salary_max": 181000.0,
     "salary_min": 144800.0,
+    "workplace_type": ""
+  },
+  "twilio:8476922": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 164300.0,
+    "salary_min": 131440.0,
+    "workplace_type": ""
+  },
+  "twilio:8476924": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 134550.0,
+    "salary_min": 119600.0,
+    "workplace_type": ""
+  },
+  "twilio:8476926": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 198000.0,
+    "salary_min": 159120.0,
     "workplace_type": ""
   },
   "upstart:6708637": {
