@@ -2144,6 +2144,17 @@
     "salary_min": 230000.0,
     "workplace_type": ""
   },
+  "affirm:8040404003": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 255000.0,
+    "salary_min": 195000.0,
+    "workplace_type": ""
+  },
   "affirm:8040751003": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "",
@@ -2771,6 +2782,17 @@
     "salary_min": 115000.0,
     "workplace_type": ""
   },
+  "affirm:8227076003": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 225000.0,
+    "salary_min": 165000.0,
+    "workplace_type": ""
+  },
   "affirm:8228810003": {
     "education_requirement": "",
     "employment_type": "",
@@ -2780,6 +2802,17 @@
     "salary_currency": "",
     "salary_max": "",
     "salary_min": "",
+    "workplace_type": ""
+  },
+  "affirm:8230078003": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 233000.0,
+    "salary_min": 173000.0,
     "workplace_type": ""
   },
   "affirm:8232056003": {
@@ -2835,6 +2868,28 @@
     "salary_currency": "USD",
     "salary_max": 206000.0,
     "salary_min": 146000.0,
+    "workplace_type": ""
+  },
+  "affirm:8237191003": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 180000.0,
+    "salary_min": 130000.0,
+    "workplace_type": ""
+  },
+  "affirm:8237469003": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 290000.0,
+    "salary_min": 230000.0,
     "workplace_type": ""
   },
   "affirm:8238129003": {
@@ -4311,6 +4366,39 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "airbnb:8497092": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "airbnb:8497123": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "airbnb:8499981": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "12+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "amazon:002c7fd4-b98b-4eec-a691-aa3aad7511ec": {
     "education_requirement": "Advanced degree",
     "employment_type": "full-time",
@@ -4353,6 +4441,17 @@
     "salary_currency": "USD",
     "salary_max": 186100.0,
     "salary_min": 111300.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:00cf9b61-79e4-4bfc-94f2-b6121abecbce": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 205900.0,
+    "salary_min": 152200.0,
     "workplace_type": "On-site"
   },
   "amazon:00d9b09b-14ce-4566-8a6b-e96aedefc5d9": {
@@ -4518,6 +4617,17 @@
     "salary_currency": "USD",
     "salary_max": 128300.0,
     "salary_min": 73300.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:01e8828b-fc5f-49e0-888a-2af060755030": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 201200.0,
+    "salary_min": 148700.0,
     "workplace_type": "On-site"
   },
   "amazon:022195aa-a46f-4233-bf8e-f34a6b12febe": {
@@ -5046,6 +5156,17 @@
     "salary_currency": "USD",
     "salary_max": 108200.0,
     "salary_min": 61800.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:064a2692-0949-432d-a6da-75881e40074f": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 204600.0,
+    "salary_min": 151200.0,
     "workplace_type": "On-site"
   },
   "amazon:065b61ea-7f07-41ce-b5ce-97d05bc64700": {
@@ -6443,6 +6564,17 @@
     "salary_currency": "USD",
     "salary_max": 117100.0,
     "salary_min": 82700.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:155361b6-3d02-4473-bcf4-b39a5b879cf0": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "",
+    "experience_years": "1+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 215300.0,
+    "salary_min": 159200.0,
     "workplace_type": "On-site"
   },
   "amazon:155e575d-c8fa-4d07-b18e-e70f1dbee7c1": {
@@ -10174,6 +10306,17 @@
     "salary_min": 143700.0,
     "workplace_type": "On-site"
   },
+  "amazon:3a939976-e00f-4c9f-81ec-7a6d9bbfa072": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 227400.0,
+    "salary_min": 168100.0,
+    "workplace_type": "On-site"
+  },
   "amazon:3a97c345-7e82-4e38-baad-b5b17df8d08a": {
     "education_requirement": "Advanced degree",
     "employment_type": "full-time",
@@ -10372,6 +10515,17 @@
     "salary_min": 126200.0,
     "workplace_type": "On-site"
   },
+  "amazon:3cec90b2-96fc-46fc-8642-f83799b02e0a": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 182200.0,
+    "salary_min": 134600.0,
+    "workplace_type": "On-site"
+  },
   "amazon:3cf0a7cc-3019-431a-95d4-73e136cec2ea": {
     "education_requirement": "Advanced degree",
     "employment_type": "full-time",
@@ -10491,6 +10645,17 @@
     "salary_currency": "USD",
     "salary_max": 186100.0,
     "salary_min": 111300.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:3e72d3d3-8a60-47f7-967d-071cf8e9270b": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 163900.0,
+    "salary_min": 121200.0,
     "workplace_type": "On-site"
   },
   "amazon:3e7b6329-770f-4fe2-89f1-f17907277b3b": {
@@ -10911,6 +11076,17 @@
     "salary_min": "",
     "workplace_type": "On-site"
   },
+  "amazon:41ddbcea-7f0a-439d-97e2-394b62e19500": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 208200.0,
+    "salary_min": 153900.0,
+    "workplace_type": "On-site"
+  },
   "amazon:42630629-2d8e-49d9-b0f6-7f9a6a0a8a77": {
     "education_requirement": "Advanced degree",
     "employment_type": "full-time",
@@ -11041,6 +11217,17 @@
     "salary_currency": "USD",
     "salary_max": 200100.0,
     "salary_min": 147900.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:4337d454-42f8-43f2-9a90-ae2e0974c0c7": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 238200.0,
+    "salary_min": 176100.0,
     "workplace_type": "On-site"
   },
   "amazon:436a9c89-56f2-4fb4-932d-1e3fead44f5e": {
@@ -11780,6 +11967,17 @@
     "salary_min": 162700.0,
     "workplace_type": "On-site"
   },
+  "amazon:4b30ccac-46e2-474a-ac2d-cfc64006424d": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 208200.0,
+    "salary_min": 153900.0,
+    "workplace_type": "On-site"
+  },
   "amazon:4b519144-969f-4bc3-885a-f29a8c24eafa": {
     "education_requirement": "Advanced degree",
     "employment_type": "full-time",
@@ -12121,6 +12319,17 @@
     "salary_min": 80200.0,
     "workplace_type": "On-site"
   },
+  "amazon:4fea7e5d-a50b-4572-847d-4e670a55ab82": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 185000.0,
+    "salary_min": 111400.0,
+    "workplace_type": "On-site"
+  },
   "amazon:4ffddf59-4ca9-47ed-9911-129779106525": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -12264,6 +12473,17 @@
     "salary_min": 224400.0,
     "workplace_type": "On-site"
   },
+  "amazon:51dbc7eb-8397-4089-83de-9480042fde57": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": false,
+    "salary_currency": "USD",
+    "salary_max": 177600.0,
+    "salary_min": 131300.0,
+    "workplace_type": "On-site"
+  },
   "amazon:51f532a7-e010-4942-af68-af78b578dc60": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -12372,6 +12592,17 @@
     "salary_currency": "USD",
     "salary_max": 260000.0,
     "salary_min": 165700.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:52fa627a-bc2f-4572-ade5-92b0a051fe2e": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 202400.0,
+    "salary_min": 149600.0,
     "workplace_type": "On-site"
   },
   "amazon:52fd0d9e-c399-4333-ae5b-2367612398fb": {
@@ -14123,6 +14354,17 @@
     "salary_min": 147900.0,
     "workplace_type": "On-site"
   },
+  "amazon:653293e7-bde9-4925-bbcc-f08e5391bc57": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 139100.0,
+    "salary_min": 79500.0,
+    "workplace_type": "On-site"
+  },
   "amazon:65792af7-9785-48c5-9970-66917eb8f85c": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -14198,6 +14440,17 @@
     "salary_currency": "USD",
     "salary_max": 163000.0,
     "salary_min": 120500.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:6619453c-ca0b-411f-9adb-91e81e638c17": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 199300.0,
+    "salary_min": 147300.0,
     "workplace_type": "On-site"
   },
   "amazon:6625c400-3fe4-47ad-bfdc-738d8325e9fc": {
@@ -15023,6 +15276,17 @@
     "salary_currency": "USD",
     "salary_max": 117100.0,
     "salary_min": 66900.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:6def4282-96a2-426f-a2a2-ba172a634d41": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 220200.0,
+    "salary_min": 162700.0,
     "workplace_type": "On-site"
   },
   "amazon:6e0d7d51-aa70-45b1-89bd-6d3bb835bc1b": {
@@ -18237,6 +18501,17 @@
     "salary_min": 82700.0,
     "workplace_type": "On-site"
   },
+  "amazon:8c828ef0-c478-4898-96cb-075eedd8c6b6": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "6+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 163200.0,
+    "salary_min": 95400.0,
+    "workplace_type": "On-site"
+  },
   "amazon:8c8a7f69-50c1-4702-a625-72e440b29a6b": {
     "education_requirement": "",
     "employment_type": "full-time",
@@ -18411,6 +18686,17 @@
     "salary_currency": "USD",
     "salary_max": 182700.0,
     "salary_min": 135000.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:8e2fad6d-0cbb-489a-9a9f-a41620b260f4": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "1\u20133 years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 201200.0,
+    "salary_min": 148700.0,
     "workplace_type": "On-site"
   },
   "amazon:8e3ea081-bf2d-4454-b7b7-5a203bff01de": {
@@ -19876,6 +20162,17 @@
     "salary_min": "",
     "workplace_type": "On-site"
   },
+  "amazon:9d1b47af-6959-499c-886f-dce3e048fe63": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 272000.0,
+    "salary_min": 201000.0,
+    "workplace_type": "On-site"
+  },
   "amazon:9d1e8344-c3ad-4518-b6e8-e169cb3af9c3": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -20349,6 +20646,17 @@
     "salary_min": 79500.0,
     "workplace_type": "On-site"
   },
+  "amazon:a12e1617-01d5-4942-b528-d2d0818b1df1": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "6+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 204600.0,
+    "salary_min": 151200.0,
+    "workplace_type": "On-site"
+  },
   "amazon:a130cf62-a09b-4e08-a1da-5ab94125aea3": {
     "education_requirement": "",
     "employment_type": "full-time",
@@ -20523,6 +20831,17 @@
     "salary_currency": "USD",
     "salary_max": 184100.0,
     "salary_min": 136000.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:a34b0942-5bfa-4490-bf7e-1394b2ac865d": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 167800.0,
+    "salary_min": 124100.0,
     "workplace_type": "On-site"
   },
   "amazon:a36165f9-58f8-4c5b-b359-77cf06f4bc0b": {
@@ -22626,6 +22945,17 @@
     "salary_min": 90300.0,
     "workplace_type": "On-site"
   },
+  "amazon:b6c401ec-b5e7-41a4-9e88-106974f80341": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "1+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 126400.0,
+    "salary_min": 99029.0,
+    "workplace_type": "On-site"
+  },
   "amazon:b6d1472b-6dde-4114-a25d-29879e9acfde": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -23176,6 +23506,17 @@
     "salary_min": 81200.0,
     "workplace_type": "On-site"
   },
+  "amazon:bc19c1d0-c0c1-4688-8845-350029b7984d": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 117100.0,
+    "salary_min": 72600.0,
+    "workplace_type": "On-site"
+  },
   "amazon:bc2a1b06-f1fb-4191-b9ab-d0d03b2a0d9e": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -23616,6 +23957,17 @@
     "salary_min": 153000.0,
     "workplace_type": "On-site"
   },
+  "amazon:c0eda4a8-8149-4c7a-a5de-75d121f526ed": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Early career",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 112300.0,
+    "salary_min": 82700.0,
+    "workplace_type": "On-site"
+  },
   "amazon:c11e50ee-5826-49c9-a3cd-b3c2705d2a97": {
     "education_requirement": "Advanced degree",
     "employment_type": "full-time",
@@ -23999,6 +24351,17 @@
     "salary_currency": "USD",
     "salary_max": 163200.0,
     "salary_min": 95400.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:c51b7a23-04ab-41f6-b148-220107595b0d": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 115800.0,
+    "salary_min": 77200.0,
     "workplace_type": "On-site"
   },
   "amazon:c51de47e-4de7-417d-b8b4-58432a9b71bf": {
@@ -25090,6 +25453,17 @@
     "salary_min": "",
     "workplace_type": "On-site"
   },
+  "amazon:cfefee13-91a0-42d3-b57a-de4f1b01f7cb": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 129800.0,
+    "salary_min": 82700.0,
+    "workplace_type": "On-site"
+  },
   "amazon:cffdf6b0-c70e-4e19-9f0a-94c97b734d2a": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -25992,6 +26366,17 @@
     "salary_min": 135000.0,
     "workplace_type": "On-site"
   },
+  "amazon:da1168a5-2c4c-4c0a-9169-a263e15550af": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 178800.0,
+    "salary_min": 132100.0,
+    "workplace_type": "On-site"
+  },
   "amazon:da18dcd9-6667-4224-83a4-bf503bff15da": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -26067,6 +26452,17 @@
     "salary_currency": "USD",
     "salary_max": 200100.0,
     "salary_min": 147900.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:dab54d59-6cbe-4034-949f-e97c26a03541": {
+    "education_requirement": "",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 205600.0,
+    "salary_min": 152000.0,
     "workplace_type": "On-site"
   },
   "amazon:dad2cfd5-a0a9-4431-a2ae-9a5ee053eec4": {
@@ -26586,6 +26982,17 @@
     "salary_min": 77200.0,
     "workplace_type": "On-site"
   },
+  "amazon:df654b0a-4511-4f7c-9d29-cbd4ed997049": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 163900.0,
+    "salary_min": 121200.0,
+    "workplace_type": "On-site"
+  },
   "amazon:df795c63-c10c-49e8-b0b8-9e6dd35a27e9": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -26883,6 +27290,17 @@
     "salary_min": 143700.0,
     "workplace_type": "On-site"
   },
+  "amazon:e214fa6c-57a6-44ce-ae65-1d1d5f7431c7": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 196600.0,
+    "salary_min": 145300.0,
+    "workplace_type": "On-site"
+  },
   "amazon:e24102ff-a935-440e-a6a7-c1fd5b3b7c92": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "full-time",
@@ -27079,6 +27497,17 @@
     "salary_currency": "USD",
     "salary_max": 182700.0,
     "salary_min": 135000.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:e33bd9dd-9e4a-40fc-96ed-895fcce9af60": {
+    "education_requirement": "Advanced degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 160000.0,
+    "salary_min": 115400.0,
     "workplace_type": "On-site"
   },
   "amazon:e369060e-d6e5-45ef-850a-f13dfe6d37a6": {
@@ -27552,6 +27981,17 @@
     "salary_currency": "USD",
     "salary_max": 182700.0,
     "salary_min": 135000.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:e7fe8e27-d445-4f5c-9b2b-b0d1197bf081": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "2\u20133 years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 220200.0,
+    "salary_min": 162700.0,
     "workplace_type": "On-site"
   },
   "amazon:e80b6f35-6b25-4ef3-9524-7b45ba581284": {
@@ -28256,6 +28696,17 @@
     "salary_currency": "USD",
     "salary_max": 129800.0,
     "salary_min": 82700.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:ed85a1ad-143d-4962-a74b-75f9eb5b77da": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 164400.0,
+    "salary_min": 121500.0,
     "workplace_type": "On-site"
   },
   "amazon:edb90805-352a-4907-b819-60c6f9f1b80a": {
@@ -29356,6 +29807,17 @@
     "salary_currency": "USD",
     "salary_max": 169500.0,
     "salary_min": 96900.0,
+    "workplace_type": "On-site"
+  },
+  "amazon:fa52b157-325a-4452-94c3-7f470f806ee4": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "full-time",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 185200.0,
+    "salary_min": 136900.0,
     "workplace_type": "On-site"
   },
   "amazon:fa623fd3-d2d4-4ac8-96b1-3ace6657eeeb": {
@@ -31952,6 +32414,72 @@
     "salary_currency": "USD",
     "salary_max": 233168.0,
     "salary_min": 155445.0,
+    "workplace_type": ""
+  },
+  "block:5514415008": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "block:5515164008": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 233168.0,
+    "salary_min": 155445.0,
+    "workplace_type": ""
+  },
+  "block:5515634008": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "block:5515805008": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 233168.0,
+    "salary_min": 155445.0,
+    "workplace_type": ""
+  },
+  "block:5515919008": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "block:5516018008": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
     "workplace_type": ""
   },
   "brex:7704415002": {
@@ -35320,6 +35848,94 @@
     "salary_min": 208000.0,
     "workplace_type": ""
   },
+  "brex:8993707002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 277290.0,
+    "salary_min": 221832.0,
+    "workplace_type": ""
+  },
+  "brex:8993718002": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 165000.0,
+    "salary_min": 130000.0,
+    "workplace_type": ""
+  },
+  "brex:8993763002": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 165000.0,
+    "salary_min": 130000.0,
+    "workplace_type": ""
+  },
+  "brex:8993783002": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 165000.0,
+    "salary_min": 130000.0,
+    "workplace_type": ""
+  },
+  "brex:8994159002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 277290.0,
+    "salary_min": 221832.0,
+    "workplace_type": ""
+  },
+  "brex:8994196002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 322000.0,
+    "salary_min": 258000.0,
+    "workplace_type": ""
+  },
+  "brex:8994201002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 322000.0,
+    "salary_min": 258000.0,
+    "workplace_type": ""
+  },
+  "brex:8994202002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 322000.0,
+    "salary_min": 258000.0,
+    "workplace_type": ""
+  },
   "chime:8342899002": {
     "education_requirement": "",
     "employment_type": "",
@@ -36321,6 +36937,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "chime:8982114002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "chime:8984282002": {
     "education_requirement": "",
     "employment_type": "",
@@ -36348,6 +36975,39 @@
     "employment_type": "",
     "experience_level": "Experienced",
     "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "chime:8993858002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "chime:8993859002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "chime:8994076002": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "4+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -38911,6 +39571,17 @@
     "employment_type": "",
     "experience_level": "",
     "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "coinbase:8501912": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -41722,6 +42393,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "datadog:8501791": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "lendingtree:6701519": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "",
@@ -42438,6 +43120,17 @@
     "workplace_type": "Hybrid"
   },
   "notion:17338911-9313-4146-90f5-abd9fa5a17b0": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
+  "notion:18af969b-f135-4609-a932-1383cdc75774": {
     "education_requirement": "",
     "employment_type": "FullTime",
     "experience_level": "",
@@ -43582,6 +44275,17 @@
     "workplace_type": "OnSite"
   },
   "openai:04050b95-dde6-48c4-a5a2-1a9691560e82": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
+  "openai:042f6744-51b0-49fa-b24f-c3c796f54dee": {
     "education_requirement": "",
     "employment_type": "FullTime",
     "experience_level": "",
@@ -44956,6 +45660,17 @@
     "salary_min": "",
     "workplace_type": "Hybrid"
   },
+  "openai:2b03dcd0-e75e-4212-ab2e-f00e024049af": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
   "openai:2b5587bf-9df9-4606-920b-a988e392a2d2": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -45142,6 +45857,17 @@
     "salary_max": "",
     "salary_min": "",
     "workplace_type": "Hybrid"
+  },
+  "openai:2ed0de51-45ce-49fa-a8c0-1d11cf0731cd": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
   },
   "openai:2ee19240-419a-479a-a00e-72436ae2b27a": {
     "education_requirement": "",
@@ -45560,6 +46286,17 @@
     "salary_max": "",
     "salary_min": "",
     "workplace_type": ""
+  },
+  "openai:3942de32-739a-409a-841c-828af04bad83": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
   },
   "openai:39e06ef9-5e62-425d-81e2-e8690188011f": {
     "education_requirement": "",
@@ -46639,6 +47376,17 @@
     "salary_min": "",
     "workplace_type": "Hybrid"
   },
+  "openai:5bc13791-4083-4ad9-98a3-db868876ddec": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
   "openai:5c3a17db-62f1-4145-93b0-2f207d4d4af8": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -46880,6 +47628,17 @@
     "salary_max": "",
     "salary_min": "",
     "workplace_type": ""
+  },
+  "openai:60b4b0f0-c5f1-48af-ad9b-716f2b5ce040": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
   },
   "openai:60f8bcbc-3ca5-42f4-a73b-e864a6340a16": {
     "education_requirement": "",
@@ -47409,6 +48168,17 @@
     "salary_min": "",
     "workplace_type": "Hybrid"
   },
+  "openai:70042d81-4db6-4c5c-bdb2-76c133ee2917": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
   "openai:708121e8-51ac-4a24-a2ff-bd9889ba5486": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -47925,6 +48695,28 @@
     "salary_max": "",
     "salary_min": "",
     "workplace_type": ""
+  },
+  "openai:7e83adcc-3816-4ba2-8a9a-80f954b408c1": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
+  "openai:7f34040e-6963-42bc-be3b-c022e6e205b5": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
   },
   "openai:7f4c5eef-37f9-4454-a1fb-ef1e66b075d9": {
     "education_requirement": "",
@@ -48696,6 +49488,17 @@
     "salary_min": "",
     "workplace_type": "Hybrid"
   },
+  "openai:97295baa-ca7e-4650-bffb-cf18bd74b9a8": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
   "openai:9747412d-a23d-48ba-bddd-ad1247c360f5": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -49202,6 +50005,17 @@
     "salary_min": "",
     "workplace_type": "Hybrid"
   },
+  "openai:a2e1c212-4512-4261-a653-73c22e38eea9": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "openai:a4332746-163e-4506-b62a-90758fb7a950": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -49212,6 +50026,17 @@
     "salary_max": "",
     "salary_min": "",
     "workplace_type": "OnSite"
+  },
+  "openai:a433a2d5-dda5-434f-aae2-4675a90a0d3f": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
   },
   "openai:a46ffc60-39c6-4b1e-bd0f-9c33a8b06703": {
     "education_requirement": "",
@@ -50633,6 +51458,17 @@
     "workplace_type": "Hybrid"
   },
   "openai:d4084bb6-f9fa-46df-87ef-da6caed88455": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
+  "openai:d40e865d-d400-4ff6-a0d1-4b621689723a": {
     "education_requirement": "",
     "employment_type": "FullTime",
     "experience_level": "",
@@ -56836,6 +57672,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "pinterest:8495523": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "plaid:027e260d-230b-4f7c-b145-dfade9d49bd6": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -56911,7 +57758,7 @@
     "salary_currency": "",
     "salary_max": "",
     "salary_min": "",
-    "workplace_type": "Hybrid"
+    "workplace_type": "OnSite"
   },
   "plaid:130486d3-15c8-4a9f-8dc6-41850b77c24c": {
     "education_requirement": "",
@@ -57222,6 +58069,17 @@
     "workplace_type": "Hybrid"
   },
   "plaid:4dc5e1a3-00da-4ff2-a3a1-44d86d2ce9b5": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
+  "plaid:4ecc8b0c-1e2c-4d25-90ac-5d3a516af078": {
     "education_requirement": "",
     "employment_type": "FullTime",
     "experience_level": "",
@@ -58486,6 +59344,17 @@
     "salary_min": "",
     "workplace_type": "Hybrid"
   },
+  "plaid:fe58a130-5893-48fe-9557-663e0753f6a7": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
   "plaid:fe9fab1a-5d42-455d-88d3-908214291927": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -58905,6 +59774,17 @@
     "workplace_type": "Hybrid"
   },
   "ramp:498d0fa0-d6e2-4755-9004-736dcae47d81": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
+  "ramp:4ab7e941-5a47-45d5-8d7f-976d7d75389a": {
     "education_requirement": "",
     "employment_type": "FullTime",
     "experience_level": "",
@@ -60763,6 +61643,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "reddit:8120566": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "reddit:8122606": {
     "education_requirement": "",
     "employment_type": "",
@@ -62402,6 +63293,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "reddit:8501777": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "robinhood:6494244": {
     "education_requirement": "",
     "employment_type": "",
@@ -64008,6 +64910,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "robinhood:8404508": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "6+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "robinhood:8404511": {
     "education_requirement": "Advanced degree",
     "employment_type": "",
@@ -64822,6 +65735,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "robinhood:8477277": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "robinhood:8477674": {
     "education_requirement": "",
     "employment_type": "",
@@ -64937,6 +65861,28 @@
     "employment_type": "",
     "experience_level": "Experienced",
     "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "robinhood:8498950": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "robinhood:8500641": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -65460,6 +66406,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "samsara:8036863": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "samsara:8039914": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "",
@@ -65483,10 +66440,10 @@
     "workplace_type": ""
   },
   "samsara:8053880": {
-    "education_requirement": "Bachelor's degree",
+    "education_requirement": "Advanced degree",
     "employment_type": "",
     "experience_level": "Experienced",
-    "experience_years": "6+ years",
+    "experience_years": "6\u20138 years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -68611,6 +69568,28 @@
     "employment_type": "",
     "experience_level": "",
     "experience_years": "15+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "sofi:8235903003": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "sofi:8235922003": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -72225,11 +73204,33 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "stripe:8465988": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "7+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "stripe:8467498": {
     "education_requirement": "",
     "employment_type": "",
     "experience_level": "Experienced",
     "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "stripe:8467511": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -72263,6 +73264,17 @@
     "employment_type": "",
     "experience_level": "Experienced",
     "experience_years": "5+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "stripe:8477061": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -72307,6 +73319,28 @@
     "employment_type": "",
     "experience_level": "",
     "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "stripe:8501360": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "10+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "stripe:8501550": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
@@ -74942,6 +75976,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "toast:8464506": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Early career",
+    "experience_years": "1\u20132 years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "toast:8464614": {
     "education_requirement": "",
     "employment_type": "",
@@ -75756,6 +76801,116 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "toast:8500880": {
+    "education_requirement": "Bachelor's degree",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "1+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8500932": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8500936": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8501434": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8501469": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8501886": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "5+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8502121": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8502301": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "1+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8502453": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "2+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8502622": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "1+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "twilio:7689461": {
     "education_requirement": "",
     "employment_type": "",
@@ -75818,8 +76973,8 @@
     "experience_years": "6+ years",
     "finance_area": false,
     "salary_currency": "USD",
-    "salary_max": 218900.0,
-    "salary_min": 175120.0,
+    "salary_max": 181000.0,
+    "salary_min": 144800.0,
     "workplace_type": ""
   },
   "twilio:8065040": {
@@ -76619,6 +77774,17 @@
     "employment_type": "",
     "experience_level": "Experienced",
     "experience_years": "8+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "twilio:8484656": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
     "finance_area": false,
     "salary_currency": "",
     "salary_max": "",
@@ -77450,6 +78616,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "upstart:8397860": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "3+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "upstart:8400676": {
     "education_requirement": "Bachelor's degree",
     "employment_type": "",
@@ -77587,6 +78764,17 @@
     "employment_type": "",
     "experience_level": "Experienced",
     "experience_years": "10+ years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "upstart:8501196": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "9+ years",
     "finance_area": true,
     "salary_currency": "",
     "salary_max": "",
