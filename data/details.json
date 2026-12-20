@@ -1363,6 +1363,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "adyen:8474169": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": true,
+    "salary_currency": "USD",
+    "salary_max": 243000.0,
+    "salary_min": 180000.0,
+    "workplace_type": ""
+  },
   "adyen:8474396": {
     "education_requirement": "",
     "employment_type": "",
