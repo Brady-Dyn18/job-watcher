@@ -52678,6 +52678,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "openai:f50a8575-731e-4ce2-94c8-e28fb82adfb0": {
+    "education_requirement": "",
+    "employment_type": "FullTime",
+    "experience_level": "",
+    "experience_years": "",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": "Hybrid"
+  },
   "openai:f568de05-d557-4e70-aa12-256c637c7ef5": {
     "education_requirement": "",
     "employment_type": "FullTime",
@@ -73061,6 +73072,17 @@
     "salary_min": "",
     "workplace_type": ""
   },
+  "stripe:8429423": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "Experienced",
+    "experience_years": "8\u201310 years",
+    "finance_area": true,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
   "stripe:8430938": {
     "education_requirement": "",
     "employment_type": "",
@@ -76912,6 +76934,28 @@
     "workplace_type": ""
   },
   "toast:8502622": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "1+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8505662": {
+    "education_requirement": "",
+    "employment_type": "",
+    "experience_level": "",
+    "experience_years": "1+ years",
+    "finance_area": false,
+    "salary_currency": "",
+    "salary_max": "",
+    "salary_min": "",
+    "workplace_type": ""
+  },
+  "toast:8505663": {
     "education_requirement": "",
     "employment_type": "",
     "experience_level": "",
